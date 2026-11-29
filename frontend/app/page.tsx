@@ -1,11 +1,22 @@
-import type { Metadata } from 'next';
-import HomePage from '../components/HomePage';
+'use client';
 
-export const metadata: Metadata = {
-  title: 'VeriRAG — Document Q&A with citations',
-  description: 'Search your documents, ask questions, and inspect the passages behind each answer.',
-};
+import React from 'react';
+import { useAuth } from '../lib/AuthContext';
+import LandingPage from '../components/LandingPage';
+import Dashboard from '../components/Dashboard';
 
 export default function Home() {
-  return <HomePage />;
+  const { user, loading } = useAuth();
+
+  // Show nothing while checking auth status to avoid flashes
+  if (loading) {
+    return null;
+  }
+
+  if (!user) {
+    return <LandingPage />;
+  }
+
+  return <Dashboard />;
 }
+
