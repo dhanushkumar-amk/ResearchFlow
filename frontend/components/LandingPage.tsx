@@ -87,9 +87,11 @@ export default function LandingPage() {
               <a href="#demo" className={styles.primary}>Try the demo <ArrowDown size={16} aria-hidden="true" /></a>
               <a href={destination} className={styles.secondary}>{action}<ArrowRight size={16} aria-hidden="true" /></a>
             </div>
-          </motion.div>
-          <motion.div className={styles.heroArt} initial={reduced ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduced ? 0 : .6, delay: reduced ? 0 : .1 }}>
-            <Image src="/landing/verirag-evidence.webp" alt="" fill sizes="(max-width: 800px) 100vw, 620px" preload />
+            <div className={styles.proof} aria-label="VeriRAG capabilities">
+              <span><strong>100%</strong> source-linked answers</span>
+              <span><strong>Hybrid</strong> retrieval built in</span>
+              <span><strong>Local-first</strong> document workspace</span>
+            </div>
           </motion.div>
         </section>
 
