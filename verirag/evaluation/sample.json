@@ -1,0 +1,14 @@
+{
+  "documents": [
+    {"name": "Canopy survey", "text": "Urban canopy coverage averaged 28 percent across central streets. Streets with no tree canopy were prioritized for shade improvements."},
+    {"name": "Field protocol", "text": "Researchers should measure air temperature 1.5 meters above the pavement. Each site requires three consecutive measurements."},
+    {"name": "Equipment guide", "text": "The air-temperature sensor model is T-408. Calibrate the sensor at the beginning of every field day."},
+    {"name": "Park watering plan", "text": "Newly planted trees receive 45 liters of water per week during their first summer. The irrigation team logs rainfall before each visit."}
+  ],
+  "questions": [
+    {"question": "What was the average urban canopy coverage?", "sources": ["Canopy survey"], "expected_phrase": "28 percent"},
+    {"question": "At what height should researchers measure air temperature?", "sources": ["Field protocol"], "expected_phrase": "1.5 meters"},
+    {"question": "What air temperature sensor model is listed?", "sources": ["Equipment guide"], "expected_phrase": "T-408"},
+    {"question": "How much water do newly planted trees receive per week?", "sources": ["Park watering plan"], "expected_phrase": "45 liters"}
+  ]
+}

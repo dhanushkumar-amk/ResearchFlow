@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VeriRAG — Document Q&A</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header><a href="/">VeriRAG</a><a href="/docs">API docs</a></header>
+  <main>
+    <h1>Ask your documents.</h1>
+    <p>Find relevant passages and inspect the exact excerpts behind each answer.</p>
+    <div class="workspace">
+      <section aria-labelledby="question-title">
+        <h2 id="question-title">Ask a question</h2>
+        <form id="ask">
+          <label for="question">Question</label>
+          <textarea id="question" rows="3" maxlength="1800" required placeholder="What do my sources say?"></textarea>
+          <label for="strategy">Retrieval method</label>
+          <select id="strategy"><option value="hybrid">Hybrid search</option><option value="dense">Dense search</option><option value="rerank">Hybrid + cross-encoder</option></select>
+          <button>Find evidence</button>
+        </form>
+        <div id="result" aria-live="polite"></div>
+      </section>
+      <section aria-labelledby="library-title">
+        <h2 id="library-title">Source library</h2>
+        <form id="upload">
+          <label for="file">Add a document</label>
+          <input id="file" type="file" accept=".pdf,.docx,.txt,.md,.markdown" required>
+          <small>PDF, DOCX, TXT, or Markdown · up to 10 MB</small>
+          <button>Add source</button>
+        </form>
+        <p id="upload-status" role="status"></p>
+        <ul id="sources"></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
