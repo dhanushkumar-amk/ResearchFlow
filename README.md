@@ -1,3 +1,5 @@
+> **Python document Q&A** · [Run VeriRAG](verirag/README.md) for the new FastAPI workspace.
+
 # ResearchFlow
 
 A research workspace for web research, private document questions, and streamed reports. The interface uses a pale blue background, blue accents, serif report headings, and colorful pixel art. Account emails use the ResearchMind name.
