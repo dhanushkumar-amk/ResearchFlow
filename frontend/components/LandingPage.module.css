@@ -117,36 +117,3 @@
   .featureGrid article { transition: transform .3s, box-shadow .3s; }
   .featureGrid article:hover { transform: translateY(-6px); box-shadow: 0 15px 35px #4237200c; }
 }
-
-/* SaaS light theme */
-.page {
-  --ink: #17233f;
-  --muted: #60708e;
-  --line: #dfe6f2;
-  --accent: #4f46e5;
-  background: #fbfcff;
-}
-.header { background: #fbfcfff2; }
-.brand span { background: #4f46e5; }
-.primary { background: #4f46e5; color: white; box-shadow: 0 8px 20px #4f46e52b; }
-.primary:hover { background: #4338ca; }
-.secondary { background: white; border-color: #d7dfed; }
-.secondary:hover { background: #f1f3ff; border-color: #b9c3ee; }
-.hero { padding-top: clamp(4.5rem, 10vw, 8rem); }
-.hero h1 em { color: #4f46e5; }
-.proof span::before { background: #14b8a6; }
-.demo { background: #f2f4ff; border-color: #e2e6f6; }
-.choices button:hover, .choices button[aria-pressed=true] { background: #ececff; border-color: #a9a7f3; color: #3730a3; }
-.exhibit { background: white; border-color: #e1e7f1; box-shadow: 0 20px 50px #263b6b12; }
-.exhibit blockquote { background: #f2f3ff; border-color: #4f46e5; }
-.exhibit p, .evalGrid a { color: #4338ca; }
-.featureGrid article { background: #f5f7ff; border-color: #e1e7f1; }
-.featureGrid article:nth-child(2) { background: #effbf8; }
-.featureGrid article:nth-child(3) { background: #fff7ed; }
-.featureGrid article:hover { border-color: #b9c3ee; background: #eef0ff; }
-.tile { background: #e8eaff; color: #4f46e5; }
-.featureGrid article:nth-child(2) .tile { background: #d9f7ef; color: #0f766e; }
-.featureGrid article:nth-child(3) .tile { background: #ffedd5; color: #c2410c; }
-.evaluation { background: #eefbf8; border-color: #d8f1eb; }
-.terminal { background: #f3f5ff; border-color: #dfe4f2; }
-.header, .footer { border-color: #e1e7f1; }
